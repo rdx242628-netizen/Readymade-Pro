@@ -1,0 +1,15 @@
+streamlit
+yfinance
+google-generativeai
+groq
+cohere
+plotly
+pandas
+tavily-python
+pandas-ta
+prophet
+edge-tts
+requests
+pytz
+finnhub-python
+TA-Lib
